@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "Name": "PUBG MOBILE",
+    "photoURL": "https://i.ibb.co.com/gKVkd2k/pubg.png",
+    "rating": 4.2,
+    "publishYear": 2018,
+    "subCategory": "Battle Royale",
+    "size": "1.5 GB",
+    "downloads": "500M+"
+  },
+  {
+    "id": 2,
+    "Name": "Call of Duty: Mobile",
+    "photoURL": "https://i.ibb.co.com/0pBwxT51/Call-of-Duty.jpg",
+    "rating": 4.3,
+    "publishYear": 2019,
+    "subCategory": "FPS / Battle Royale",
+    "size": "2.0 GB",
+    "downloads": "300M+"
+  },
+  {
+    "id": 3,
+    "Name": "Free Fire MAX",
+    "photoURL": "https://i.ibb.co.com/Jw9h4k5w/freefire.png",
+    "rating": 4.1,
+    "publishYear": 2021,
+    "subCategory": "Battle Royale",
+    "size": "1.0 GB",
+    "downloads": "100M+"
+  },
+  {
+    "id": 4,
+    "Name": "New State Mobile",
+    "photoURL": "https://i.ibb.co.com/mF6zvxYx/new-state-mobile.jpg",
+    "rating": 4.0,
+    "publishYear": 2021,
+    "subCategory": "Battle Royale",
+    "size": "1.8 GB",
+    "downloads": "50M+"
+  },
+  {
+    "id": 5,
+    "Name": "ScarFall – The Royale Combat",
+    "photoURL": "https://i.ibb.co.com/ZstD5hc/ScarFall.jpg",
+    "rating": 4.0,
+    "publishYear": 2019,
+    "subCategory": "Battle Royale",
+    "size": "500 MB",
+    "downloads": "10M+"
+  },
+  {
+    "id": 6,
+    "Name": "Garena AOV – Arena of Valor",
+    "photoURL": "https://i.ibb.co.com/C5zJqJY8/Garena-aov.jpg",
+    "rating": 4.4,
+    "publishYear": 2017,
+    "subCategory": "MOBA / Action",
+    "size": "1.2 GB",
+    "downloads": "100M+"
+  },
+  {
+    "id": 7,
+    "Name": "Shadowgun Legends",
+    "photoURL": "https://i.ibb.co.com/1fCGLCX0/Shadow.png",
+    "rating": 4.5,
+    "publishYear": 2018,
+    "subCategory": "FPS / Action RPG",
+    "size": "1.6 GB",
+    "downloads": "50M+"
+  },
+  {
+    "id": 8,
+    "Name": "Modern Combat 5: eSports FPS",
+    "photoURL": "https://i.ibb.co.com/83g73yF/mordern-combat.jpg",
+    "rating": 4.2,
+    "publishYear": 2014,
+    "subCategory": "FPS / Multiplayer",
+    "size": "2.1 GB",
+    "downloads": "100M+"
+  },
+  {
+    "id": 9,
+    "Name": "Bullet Echo",
+    "photoURL": "https://i.ibb.co.com/2YHXMQjJ/bullet-echo.png",
+    "rating": 4.1,
+    "publishYear": 2018,
+    "subCategory": "Tactical Shooter",
+    "size": "450 MB",
+    "downloads": "20M+"
+  },
+  {
+    "id": 10,
+    "Name": "Dead Trigger 2",
+    "photoURL": "https://i.ibb.co.com/CKGqr5DY/dead-trigger-2.jpg",
+    "rating": 4.6,
+    "publishYear": 2013,
+    "subCategory": "Shooter / Zombies",
+    "size": "1.0 GB",
+    "downloads": "100M+"
+  }
+]
